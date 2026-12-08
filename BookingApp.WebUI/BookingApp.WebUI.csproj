@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>ed5c6ae6-1a28-4616-a5d5-2eef5e344ef8</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BookingApp.BusinessLayer\BookingApp.BusinessLayer.csproj" />
+    <ProjectReference Include="..\BookingApp.DtoLayer\BookingApp.DtoLayer.csproj" />
+  </ItemGroup>
+
+</Project>
