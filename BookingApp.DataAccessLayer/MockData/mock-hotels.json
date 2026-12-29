@@ -1,0 +1,1493 @@
+{
+  "status": true,
+  "message": "Success",
+  "timestamp": 1796385793877,
+  "data": {
+    "hotels": [
+      {
+        "hotel_id": 4421341,
+        "accessibilityLabel": "YOTELAIR Istanbul Airport, Duty free - International Transit area.\n7.4 Good 3196 reviews.\n‎34.3 km from downtown‬.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 1356 USD. Current price 1153 USD..\n+127 USD taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "accuratePropertyClass": 0,
+          "id": 4421341,
+          "isFirstPage": true,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "20:00"
+          },
+          "reviewScoreWord": "Good",
+          "latitude": 41.2605343156951,
+          "position": 0,
+          "reviewCount": 3196,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 7.4,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/314342597.jpg?k=c7c6758c68d2629933cd351760d657d4fa9d9e37e7ce0310034df805c07e6de1&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/314342597.jpg?k=c7c6758c68d2629933cd351760d657d4fa9d9e37e7ce0310034df805c07e6de1&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/314342597.jpg?k=c7c6758c68d2629933cd351760d657d4fa9d9e37e7ce0310034df805c07e6de1&o="
+          ],
+          "longitude": 28.7399267517089,
+          "blockIds": [
+            "442134101_309550409_0_2_0"
+          ],
+          "mainPhotoId": 314342597,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "ufi": -755070,
+          "qualityClass": 0,
+          "rankingPosition": 0,
+          "countryCode": "tr",
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 1152.89172608771,
+              "amountRounded": "$1,153",
+              "currency": "USD"
+            },
+            "benefitBadges": [],
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 126.818122344648
+            },
+            "strikethroughPrice": {
+              "currency": "USD",
+              "amountRounded": "$1,356",
+              "value": 1356.34324158172
+            }
+          },
+          "propertyClass": 0,
+          "optOutFromGalleryChanges": 0,
+          "name": "YOTELAIR Istanbul Airport, Duty free - International Transit area",
+          "currency": "EUR",
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "09:00"
+          },
+          "checkoutDate": "2027-01-18"
+        }
+      },
+      {
+        "hotel_id": 237630,
+        "accessibilityLabel": "ISG Sabiha Gökçen Airport Hotel.\n4 out of 5 stars.\n8.7 Excellent 10518 reviews.\n‎Pendik‬ • ‎30.6 km from downtown‬\n‎Sustainability certification‬.\nMobile-only price.\n Hotel room : Beds: 1 double or 2 twins.\nPrice for 3 nights, 2 adults.\nOriginal price 377 USD. Current price 323 USD..\n+35 USD taxes and charges.\nFree cancellation.",
+        "property": {
+          "position": 1,
+          "reviewCount": 10518,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 8.7,
+          "longitude": 29.3130254745483,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/680548241.jpg?k=a32cb0bb3fbc4a9cc580551e45e3594c2df8e672b06b0f0dc4b13802bb0db460&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/680548241.jpg?k=a32cb0bb3fbc4a9cc580551e45e3594c2df8e672b06b0f0dc4b13802bb0db460&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/680548241.jpg?k=a32cb0bb3fbc4a9cc580551e45e3594c2df8e672b06b0f0dc4b13802bb0db460&o="
+          ],
+          "blockIds": [
+            "23763017_440872774_2_42_0_771037"
+          ],
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: Beds: 1 double or 2 twins",
+          "mainPhotoId": 680548241,
+          "ufi": -755070,
+          "id": 237630,
+          "accuratePropertyClass": 4,
+          "isFirstPage": true,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "latitude": 40.9066125029266,
+          "reviewScoreWord": "Excellent",
+          "countryCode": "tr",
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "currency": "USD",
+              "amountRounded": "$377",
+              "value": 377.412161699832
+            },
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 35.4961492065173
+            },
+            "benefitBadges": [
+              {
+                "identifier": "Mobile Rate",
+                "text": "Mobile-only price",
+                "variant": "constructive",
+                "explanation": "Mobile-only price"
+              }
+            ],
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 322.692275354702,
+              "amountRounded": "$323"
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "propertyClass": 4,
+          "name": "ISG Sabiha Gökçen Airport Hotel",
+          "currency": "EUR",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "qualityClass": 0,
+          "rankingPosition": 1
+        }
+      },
+      {
+        "hotel_id": 8081602,
+        "accessibilityLabel": "Cronton Design Hotel.\nThis is a Preferred Plus property.\n9.2 Wonderful 3750 reviews.\n‎Fatih‬ • ‎0.8 km from downtown‬\n‎Sustainability certification‬.\nEarly 2027 Deal.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 2265 USD. Current price 625 USD..\n+75 USD taxes and charges.\nWe have 7 left at this price.",
+        "property": {
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "12:00"
+          },
+          "isPreferred": true,
+          "checkoutDate": "2027-01-18",
+          "isPreferredPlus": true,
+          "currency": "EUR",
+          "name": "Cronton Design Hotel",
+          "priceBreakdown": {
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 74.7523621584284
+            },
+            "strikethroughPrice": {
+              "value": 2265.20438911702,
+              "amountRounded": "$2,265",
+              "currency": "USD"
+            },
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$625",
+              "value": 625.203070234126
+            },
+            "benefitBadges": [
+              {
+                "text": "Early 2027 Deal",
+                "variant": "constructive",
+                "explanation": "Early 2027 Deal",
+                "identifier": "Early Year Deals"
+              }
+            ]
+          },
+          "optOutFromGalleryChanges": 1,
+          "propertyClass": 0,
+          "countryCode": "tr",
+          "rankingPosition": 2,
+          "qualityClass": 0,
+          "ufi": -755070,
+          "mainPhotoId": 591442227,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "blockIds": [
+            "808160208_342371545_0_2_0_1076049"
+          ],
+          "longitude": 28.97241,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/591442227.jpg?k=e197f851397af28795ef82c9c06089299550a0e96695bd2ca53cd10fbb149764&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/591442227.jpg?k=e197f851397af28795ef82c9c06089299550a0e96695bd2ca53cd10fbb149764&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/591442227.jpg?k=e197f851397af28795ef82c9c06089299550a0e96695bd2ca53cd10fbb149764&o="
+          ],
+          "reviewScore": 9.2,
+          "checkinDate": "2027-01-15",
+          "position": 2,
+          "reviewCount": 3750,
+          "reviewScoreWord": "Wonderful",
+          "latitude": 41.015579,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "isFirstPage": true,
+          "id": 8081602,
+          "accuratePropertyClass": 0
+        }
+      },
+      {
+        "hotel_id": 256628,
+        "accessibilityLabel": "Hotel Davos Istanbul.\nThis is a Preferred property.\n7.5 Good 645 reviews.\n‎Fatih‬ • ‎1.7 km from downtown‬.\nEarly 2027 Deal.\nBreakfast included.\n1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 165 USD. Current price 125 USD..\n+14 USD taxes and charges.\nWe have 1 left at this price.",
+        "property": {
+          "recommendedUnitsConfigurationLabel": "1 bed",
+          "mainPhotoId": 373582375,
+          "blockIds": [
+            "25662803_88796816_0_1_0"
+          ],
+          "ufi": -755070,
+          "checkinDate": "2027-01-15",
+          "position": 3,
+          "reviewCount": 645,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/373582375.jpg?k=e75f831992902e6d79e723226e7c28f84a641729560c4fcb028e53ac1e2108f3&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/373582375.jpg?k=e75f831992902e6d79e723226e7c28f84a641729560c4fcb028e53ac1e2108f3&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/373582375.jpg?k=e75f831992902e6d79e723226e7c28f84a641729560c4fcb028e53ac1e2108f3&o="
+          ],
+          "longitude": 28.9543658494949,
+          "reviewScore": 7.5,
+          "isFirstPage": true,
+          "reviewScoreWord": "Good",
+          "latitude": 41.0106411251574,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "untilTime": "23:00",
+            "fromTime": "14:00"
+          },
+          "accuratePropertyClass": 0,
+          "id": 256628,
+          "name": "Hotel Davos Istanbul",
+          "isPreferred": true,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "11:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "currency": "EUR",
+          "countryCode": "tr",
+          "priceBreakdown": {
+            "excludedPrice": {
+              "value": 13.80414823309,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "amountRounded": "$165",
+              "value": 165.125134932857,
+              "currency": "USD"
+            },
+            "grossPrice": {
+              "currency": "USD",
+              "value": 125.491951596272,
+              "amountRounded": "$125"
+            },
+            "taxExceptions": [],
+            "benefitBadges": [
+              {
+                "identifier": "Early Year Deals",
+                "explanation": "Early 2027 Deal",
+                "variant": "constructive",
+                "text": "Early 2027 Deal"
+              }
+            ]
+          },
+          "propertyClass": 0,
+          "optOutFromGalleryChanges": 0,
+          "rankingPosition": 3,
+          "qualityClass": 0
+        }
+      },
+      {
+        "hotel_id": 17301617,
+        "accessibilityLabel": "Nobel Suites.\n9.5 Exceptional 6 reviews.\n‎Beyoglu‬ • ‎1.8 km from downtown‬.\nMobile-only price.\n Private suite – 50 m² : 2 beds • 1 bedroom • 1 living room • 1 bathroom.\nPrice for 3 nights, 2 adults.\nOriginal price 474 USD. Current price 355 USD..\n+39 USD taxes and charges.\nWe have 4 left at this price.",
+        "property": {
+          "qualityClass": 0,
+          "rankingPosition": 4,
+          "countryCode": "tr",
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 355.46961756455,
+              "amountRounded": "$355"
+            },
+            "benefitBadges": [
+              {
+                "explanation": "Mobile-only price",
+                "text": "Mobile-only price",
+                "variant": "constructive",
+                "identifier": "Mobile Rate"
+              }
+            ],
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 39.1016319521006
+            },
+            "strikethroughPrice": {
+              "amountRounded": "$474",
+              "value": 473.959458878859,
+              "currency": "USD"
+            }
+          },
+          "optOutFromGalleryChanges": 1,
+          "propertyClass": 0,
+          "name": "Nobel Suites",
+          "currency": "EUR",
+          "checkoutDate": "2027-01-18",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "id": 17301617,
+          "accuratePropertyClass": 0,
+          "isFirstPage": true,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "23:00"
+          },
+          "wishlistName": "Istanbul",
+          "reviewScoreWord": "Exceptional",
+          "latitude": 41.0238691,
+          "reviewCount": 6,
+          "position": 4,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 9.5,
+          "longitude": 28.977288,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/920364628.jpg?k=809fa4788837314add720d494d2a9585a9ccf02c11a8b815f9b43babe3a8ffc6&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/920364628.jpg?k=809fa4788837314add720d494d2a9585a9ccf02c11a8b815f9b43babe3a8ffc6&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/920364628.jpg?k=809fa4788837314add720d494d2a9585a9ccf02c11a8b815f9b43babe3a8ffc6&o="
+          ],
+          "blockIds": [
+            "1730161701_444650323_2_0_0"
+          ],
+          "recommendedUnitsConfigurationLabel": "<b>Private suite – 50 m²</b>: 2 beds • 1 bedroom • 1 living room • 1 bathroom",
+          "mainPhotoId": 920364628,
+          "ufi": -755070
+        }
+      },
+      {
+        "hotel_id": 337149,
+        "accessibilityLabel": "Dosso Dossi Hotels & SPA Golden Horn.\n5 out of 5 stars.\nThis is a Preferred property.\n7.9 Good 5074 reviews.\n‎Beyoglu‬ • ‎5.5 km from downtown‬\n‎Sustainability certification‬.\nLimited-time Deal.\nBreakfast included.\n Hotel room : 2 beds.\nPrice for 3 nights, 2 adults.\nOriginal price 279 USD. Current price 177 USD..\n+21 USD taxes and charges.",
+        "property": {
+          "checkoutDate": "2027-01-18",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "isPreferred": true,
+          "currency": "EUR",
+          "name": "Dosso Dossi Hotels & SPA Golden Horn",
+          "optOutFromGalleryChanges": 1,
+          "propertyClass": 5,
+          "priceBreakdown": {
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$177",
+              "value": 176.806348533412
+            },
+            "taxExceptions": [],
+            "benefitBadges": [
+              {
+                "identifier": "Limited Time Deal",
+                "explanation": "Limited-time Deal",
+                "variant": "constructive",
+                "text": "Limited-time Deal"
+              }
+            ],
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 21.1396012241041
+            },
+            "strikethroughPrice": {
+              "currency": "USD",
+              "value": 278.524323983132,
+              "amountRounded": "$279"
+            }
+          },
+          "countryCode": "tr",
+          "rankingPosition": 5,
+          "qualityClass": 0,
+          "ufi": -755070,
+          "mainPhotoId": 934671850,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 2 beds",
+          "blockIds": [
+            "33714901_94417834_2_1_0_611356"
+          ],
+          "longitude": 28.9493554830551,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/934671850.jpg?k=b7128eac535cfb191f1f541ddc73ffed02ebf1b3d38f1abcfe52d84af754d3f2&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/934671850.jpg?k=b7128eac535cfb191f1f541ddc73ffed02ebf1b3d38f1abcfe52d84af754d3f2&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/934671850.jpg?k=b7128eac535cfb191f1f541ddc73ffed02ebf1b3d38f1abcfe52d84af754d3f2&o="
+          ],
+          "reviewScore": 7.9,
+          "checkinDate": "2027-01-15",
+          "reviewCount": 5074,
+          "position": 5,
+          "latitude": 41.0538365199053,
+          "reviewScoreWord": "Good",
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "wishlistName": "Istanbul",
+          "isFirstPage": true,
+          "id": 337149,
+          "accuratePropertyClass": 5
+        }
+      },
+      {
+        "hotel_id": 407018,
+        "accessibilityLabel": "Ersari Hotel.\n8.6 Excellent 708 reviews.\n‎Fatih‬ • ‎350 m from downtown‬.\nBreakfast included.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 261 USD. Current price 143 USD..\n+16 USD taxes and charges.\nWe have 1 left at this price.",
+        "property": {
+          "isFirstPage": true,
+          "reviewScoreWord": "Excellent",
+          "latitude": 41.0057146175029,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "accuratePropertyClass": 0,
+          "id": 407018,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "mainPhotoId": 41187831,
+          "blockIds": [
+            "40701804_88797700_2_1_0"
+          ],
+          "ufi": -755070,
+          "checkinDate": "2027-01-15",
+          "position": 6,
+          "reviewCount": 708,
+          "longitude": 28.9716392755508,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/41187831.jpg?k=9b02146a0098804dd8de1f0925e4bc51da8d6ce0568ef4dac64b0a69c1071cbf&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/41187831.jpg?k=9b02146a0098804dd8de1f0925e4bc51da8d6ce0568ef4dac64b0a69c1071cbf&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/41187831.jpg?k=9b02146a0098804dd8de1f0925e4bc51da8d6ce0568ef4dac64b0a69c1071cbf&o="
+          ],
+          "reviewScore": 8.6,
+          "rankingPosition": 6,
+          "qualityClass": 0,
+          "name": "Ersari Hotel",
+          "checkout": {
+            "untilTime": "11:00",
+            "fromTime": "00:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "currency": "EUR",
+          "countryCode": "tr",
+          "propertyClass": 0,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "currency": "USD",
+              "amountRounded": "$261",
+              "value": 260.677702383373
+            },
+            "excludedPrice": {
+              "value": 15.7715919806799,
+              "currency": "USD"
+            },
+            "benefitBadges": [],
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$143",
+              "value": 143.377666074362
+            },
+            "taxExceptions": []
+          }
+        }
+      },
+      {
+        "hotel_id": 6621917,
+        "accessibilityLabel": "Hilton Mall Of Istanbul.\n5 out of 5 stars.\nThis is a Preferred property.\n8.1 Very Good 1060 reviews.\n‎15.5 km from downtown‬\n‎Sustainability certification‬.\nLate Escape Deal.\n1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 633 USD. Current price 538 USD..\n+59 USD taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "id": 6621917,
+          "accuratePropertyClass": 5,
+          "latitude": 41.063684153973,
+          "reviewScoreWord": "Very Good",
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "23:30"
+          },
+          "isFirstPage": true,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/483765102.jpg?k=b3b0123f4003a98037dd410ec519270f620e52e8222d1fd8846ea2bdb0668447&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/483765102.jpg?k=b3b0123f4003a98037dd410ec519270f620e52e8222d1fd8846ea2bdb0668447&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/483765102.jpg?k=b3b0123f4003a98037dd410ec519270f620e52e8222d1fd8846ea2bdb0668447&o="
+          ],
+          "longitude": 28.8046993559981,
+          "reviewScore": 8.1,
+          "checkinDate": "2027-01-15",
+          "position": 7,
+          "reviewCount": 1060,
+          "ufi": -755070,
+          "recommendedUnitsConfigurationLabel": "1 bed",
+          "mainPhotoId": 483765102,
+          "blockIds": [
+            "662191705_274563465_2_34_0"
+          ],
+          "rankingPosition": 7,
+          "qualityClass": 0,
+          "propertyClass": 5,
+          "optOutFromGalleryChanges": 1,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$538",
+              "value": 538.273124340615
+            },
+            "benefitBadges": [
+              {
+                "explanation": "Late Escape Deal",
+                "variant": "constructive",
+                "text": "Late Escape Deal",
+                "identifier": "Late Escape Campaign"
+              }
+            ],
+            "excludedPrice": {
+              "value": 59.2100436774678,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "currency": "USD",
+              "value": 633.262499224253,
+              "amountRounded": "$633"
+            }
+          },
+          "countryCode": "tr",
+          "isPreferred": true,
+          "checkout": {
+            "fromTime": "06:30",
+            "untilTime": "12:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "currency": "EUR",
+          "name": "Hilton Mall Of Istanbul"
+        }
+      },
+      {
+        "hotel_id": 14292566,
+        "accessibilityLabel": "Aloft by Marriott Istanbul Karakoy.\n4 out of 5 stars.\nThis is a Preferred property.\n9.0 Wonderful 165 reviews.\n‎Beyoglu‬ • ‎1.9 km from downtown‬\n‎Sustainability certification‬.\n Hotel room : 2 beds.\nPrice for 3 nights, 2 adults.\n353 USD.\n+37 USD taxes and charges.",
+        "property": {
+          "qualityClass": 0,
+          "rankingPosition": 8,
+          "countryCode": "tr",
+          "propertyClass": 4,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 352.560398818114,
+              "amountRounded": "$353",
+              "currency": "USD"
+            },
+            "benefitBadges": [],
+            "excludedPrice": {
+              "value": 36.9955199546806,
+              "currency": "USD"
+            }
+          },
+          "name": "Aloft by Marriott Istanbul Karakoy",
+          "currency": "EUR",
+          "checkoutDate": "2027-01-18",
+          "isPreferred": true,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "accuratePropertyClass": 4,
+          "id": 14292566,
+          "isFirstPage": true,
+          "checkin": {
+            "fromTime": "15:00",
+            "untilTime": "00:00"
+          },
+          "wishlistName": "Istanbul",
+          "latitude": 41.02493223,
+          "reviewScoreWord": "Wonderful",
+          "reviewCount": 165,
+          "position": 8,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 9,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/900840798.jpg?k=6dacace47ec710596fd63c320808d961f9abe7d0f334b28ca5ff1b052dbc56f1&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/900840798.jpg?k=6dacace47ec710596fd63c320808d961f9abe7d0f334b28ca5ff1b052dbc56f1&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/900840798.jpg?k=6dacace47ec710596fd63c320808d961f9abe7d0f334b28ca5ff1b052dbc56f1&o="
+          ],
+          "longitude": 28.97195018,
+          "blockIds": [
+            "1429256605_414554940_0_2_0"
+          ],
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 2 beds",
+          "mainPhotoId": 900840798,
+          "ufi": -755070
+        }
+      },
+      {
+        "hotel_id": 7213898,
+        "accessibilityLabel": "ibis Styles Istanbul Merter.\n5 out of 5 stars.\nThis is a Preferred property.\n9.0 Wonderful 3565 reviews.\n‎European Side‬ • ‎7.5 km from downtown‬\n‎Sustainability certification‬.\nEarly 2027 Deal.\n1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 211 USD. Current price 169 USD..\n+19 USD taxes and charges.",
+        "property": {
+          "qualityClass": 0,
+          "rankingPosition": 9,
+          "countryCode": "tr",
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "currency": "USD",
+              "amountRounded": "$211",
+              "value": 211.380067308627
+            },
+            "excludedPrice": {
+              "value": 18.6014634772133,
+              "currency": "USD"
+            },
+            "benefitBadges": [
+              {
+                "explanation": "Early 2027 Deal",
+                "variant": "constructive",
+                "text": "Early 2027 Deal",
+                "identifier": "Early Year Deals"
+              }
+            ],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 169.104036292848,
+              "amountRounded": "$169"
+            },
+            "taxExceptions": []
+          },
+          "propertyClass": 5,
+          "name": "ibis Styles Istanbul Merter",
+          "currency": "EUR",
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "12:00"
+          },
+          "isPreferred": true,
+          "checkoutDate": "2027-01-18",
+          "accuratePropertyClass": 5,
+          "id": 7213898,
+          "isFirstPage": true,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "latitude": 41.00878,
+          "reviewScoreWord": "Wonderful",
+          "position": 9,
+          "reviewCount": 3565,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 9,
+          "longitude": 28.88558,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/594751634.jpg?k=251f56de7a19ad2043fff1fd3b925d50f48ccccec0f66c803bff700daa2afb9f&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/594751634.jpg?k=251f56de7a19ad2043fff1fd3b925d50f48ccccec0f66c803bff700daa2afb9f&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/594751634.jpg?k=251f56de7a19ad2043fff1fd3b925d50f48ccccec0f66c803bff700daa2afb9f&o="
+          ],
+          "blockIds": [
+            "721389802_309272941_2_1_0"
+          ],
+          "recommendedUnitsConfigurationLabel": "1 bed",
+          "mainPhotoId": 594751634,
+          "ufi": -755070
+        }
+      },
+      {
+        "hotel_id": 247870,
+        "accessibilityLabel": "Grand S Hotel.\n4 out of 5 stars.\nThis is a Preferred Plus property.\n8.2 Very Good 1166 reviews.\n‎Esenler‬ • ‎7.4 km from downtown‬.\nEarly 2027 Deal.\nBreakfast included.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 316 USD. Current price 189 USD..\n+23 USD taxes and charges.",
+        "property": {
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/597277671.jpg?k=8904e91e0fa9685603af5f4890ec91a36b1878d24a0256bdd3cb5901b6044314&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/597277671.jpg?k=8904e91e0fa9685603af5f4890ec91a36b1878d24a0256bdd3cb5901b6044314&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/597277671.jpg?k=8904e91e0fa9685603af5f4890ec91a36b1878d24a0256bdd3cb5901b6044314&o="
+          ],
+          "longitude": 28.8932436704636,
+          "reviewScore": 8.2,
+          "checkinDate": "2027-01-15",
+          "reviewCount": 1166,
+          "position": 10,
+          "ufi": -755070,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "mainPhotoId": 597277671,
+          "blockIds": [
+            "24787002_94958946_2_1_0_1248689"
+          ],
+          "accuratePropertyClass": 4,
+          "id": 247870,
+          "latitude": 41.0342747368571,
+          "reviewScoreWord": "Very Good",
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "wishlistName": "Istanbul",
+          "isFirstPage": true,
+          "propertyClass": 4,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "benefitBadges": [
+              {
+                "identifier": "Early Year Deals",
+                "explanation": "Early 2027 Deal",
+                "text": "Early 2027 Deal",
+                "variant": "constructive"
+              }
+            ],
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$189",
+              "value": 188.950050018536
+            },
+            "taxExceptions": [],
+            "strikethroughPrice": {
+              "currency": "USD",
+              "value": 315.972972585906,
+              "amountRounded": "$316"
+            },
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 22.5920997223248
+            }
+          },
+          "countryCode": "tr",
+          "checkoutDate": "2027-01-18",
+          "isPreferredPlus": true,
+          "isPreferred": true,
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "12:00"
+          },
+          "currency": "EUR",
+          "name": "Grand S Hotel",
+          "rankingPosition": 10,
+          "qualityClass": 0
+        }
+      },
+      {
+        "hotel_id": 4217930,
+        "accessibilityLabel": "Vision Deluxe Hotel.\n3 out of 5 stars.\n8.3 Very Good 883 reviews.\n‎Fatih‬ • ‎1.7 km from downtown‬.\nMobile-only price.\nBreakfast included.\n3 beds.\nPrice for 3 nights, 2 adults.\nOriginal price 172 USD. Current price 137 USD..\n+15 USD taxes and charges.",
+        "property": {
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/169449105.jpg?k=cee84b80810f017b82ea31d658b45bdfe7cb7a3e1aef64bc777257346cc64081&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/169449105.jpg?k=cee84b80810f017b82ea31d658b45bdfe7cb7a3e1aef64bc777257346cc64081&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/169449105.jpg?k=cee84b80810f017b82ea31d658b45bdfe7cb7a3e1aef64bc777257346cc64081&o="
+          ],
+          "longitude": 28.95407,
+          "reviewScore": 8.3,
+          "checkinDate": "2027-01-15",
+          "position": 11,
+          "reviewCount": 883,
+          "ufi": -755070,
+          "recommendedUnitsConfigurationLabel": "3 beds",
+          "mainPhotoId": 169449105,
+          "blockIds": [
+            "421793002_128046967_0_1_0"
+          ],
+          "accuratePropertyClass": 3,
+          "id": 4217930,
+          "latitude": 41.010593,
+          "reviewScoreWord": "Very Good",
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "untilTime": "16:00",
+            "fromTime": "14:00"
+          },
+          "isFirstPage": true,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "value": 15.1181949814803,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "currency": "USD",
+              "amountRounded": "$172",
+              "value": 171.795675465226
+            },
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$137",
+              "value": 137.438529831638
+            },
+            "benefitBadges": [
+              {
+                "variant": "constructive",
+                "text": "Mobile-only price",
+                "explanation": "Mobile-only price",
+                "identifier": "Mobile Rate"
+              }
+            ]
+          },
+          "optOutFromGalleryChanges": 0,
+          "propertyClass": 3,
+          "countryCode": "tr",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "10:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "currency": "EUR",
+          "name": "Vision Deluxe Hotel",
+          "rankingPosition": 11,
+          "qualityClass": 0
+        }
+      },
+      {
+        "hotel_id": 7294218,
+        "accessibilityLabel": "The Grand Tower Hotel.\n7.3 Good 1822 reviews.\n‎Fatih‬ • ‎0.8 km from downtown‬.\nMobile-only price.\nBreakfast included.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 121 USD. Current price 97 USD..\n+11 USD taxes and charges.\nFree cancellation.\nWe have 6 left at this price.",
+        "property": {
+          "checkinDate": "2027-01-15",
+          "reviewCount": 1822,
+          "position": 12,
+          "longitude": 28.9649547141209,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/322438301.jpg?k=84abd10f5b0f477cd902c88d16c4f88bccb19fb590b37689e0ca3fbadf2e90dd&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/322438301.jpg?k=84abd10f5b0f477cd902c88d16c4f88bccb19fb590b37689e0ca3fbadf2e90dd&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/322438301.jpg?k=84abd10f5b0f477cd902c88d16c4f88bccb19fb590b37689e0ca3fbadf2e90dd&o="
+          ],
+          "reviewScore": 7.3,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "mainPhotoId": 322438301,
+          "blockIds": [
+            "729421801_409522602_2_1_0"
+          ],
+          "ufi": -755070,
+          "id": 7294218,
+          "accuratePropertyClass": 0,
+          "isFirstPage": true,
+          "latitude": 41.0065264941577,
+          "reviewScoreWord": "Good",
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "wishlistName": "Istanbul",
+          "countryCode": "tr",
+          "optOutFromGalleryChanges": 0,
+          "propertyClass": 0,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 97.0153818811562,
+              "amountRounded": "$97"
+            },
+            "benefitBadges": [
+              {
+                "explanation": "Mobile-only price",
+                "variant": "constructive",
+                "text": "Mobile-only price",
+                "identifier": "Mobile Rate"
+              }
+            ],
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 10.6717179869272
+            },
+            "strikethroughPrice": {
+              "value": 121.269256608202,
+              "amountRounded": "$121",
+              "currency": "USD"
+            }
+          },
+          "name": "The Grand Tower Hotel",
+          "checkoutDate": "2027-01-18",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "currency": "EUR",
+          "rankingPosition": 12,
+          "qualityClass": 0
+        }
+      },
+      {
+        "hotel_id": 12489531,
+        "accessibilityLabel": "Nest Deluxe Apart.\n8.6 Excellent 23 reviews.\n‎Kadikoy‬ • ‎5 km from downtown‬.\nMobile-only price.\n Entire apartment – 25 m² : 1 bed • 1 bedroom • 1 bathroom.\nPrice for 3 nights, 2 adults.\nOriginal price 158 USD. Current price 128 USD..\n+14 USD taxes and charges.\nFree cancellation.\nWe have 6 left at this price.",
+        "property": {
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "value": 14.0766134827562,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "value": 157.986486292953,
+              "amountRounded": "$158",
+              "currency": "USD"
+            },
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$128",
+              "value": 127.969036343238
+            },
+            "taxExceptions": [],
+            "benefitBadges": [
+              {
+                "variant": "constructive",
+                "text": "Mobile-only price",
+                "explanation": "Mobile-only price",
+                "identifier": "Mobile Rate"
+              }
+            ]
+          },
+          "propertyClass": 0,
+          "countryCode": "tr",
+          "currency": "EUR",
+          "checkoutDate": "2027-01-18",
+          "checkout": {
+            "fromTime": "08:00",
+            "untilTime": "12:00"
+          },
+          "name": "Nest Deluxe Apart",
+          "qualityClass": 0,
+          "rankingPosition": 13,
+          "reviewScore": 8.6,
+          "longitude": 29.03023,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/921067771.jpg?k=0fe298f3f9fffddd6a7a6868dfc02dd7469d1f381555bacb4ca21b1526800067&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/921067771.jpg?k=0fe298f3f9fffddd6a7a6868dfc02dd7469d1f381555bacb4ca21b1526800067&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/921067771.jpg?k=0fe298f3f9fffddd6a7a6868dfc02dd7469d1f381555bacb4ca21b1526800067&o="
+          ],
+          "reviewCount": 23,
+          "position": 13,
+          "checkinDate": "2027-01-15",
+          "ufi": -755070,
+          "blockIds": [
+            "1248953102_397251808_2_0_0"
+          ],
+          "recommendedUnitsConfigurationLabel": "<b>Entire apartment – 25 m²</b>: 1 bed • 1 bedroom • 1 bathroom",
+          "mainPhotoId": 921067771,
+          "accuratePropertyClass": 0,
+          "id": 12489531,
+          "checkin": {
+            "fromTime": "16:00",
+            "untilTime": "00:00"
+          },
+          "wishlistName": "Istanbul",
+          "latitude": 40.9926444,
+          "reviewScoreWord": "Excellent",
+          "isFirstPage": true
+        }
+      },
+      {
+        "hotel_id": 12873698,
+        "accessibilityLabel": "Old Harbour Hotel istanbul.\n3 out of 5 stars.\n9.2 Wonderful 722 reviews.\n‎Fatih‬ • ‎0.9 km from downtown‬.\nBreakfast included.\n Hotel room : Beds: 1 double or 2 twins.\nPrice for 3 nights, 2 adults.\nOriginal price 328 USD. Current price 197 USD..\n+22 USD taxes and charges.\nWe have 4 left at this price.",
+        "property": {
+          "isFirstPage": true,
+          "latitude": 41.004437,
+          "reviewScoreWord": "Wonderful",
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "wishlistName": "Istanbul",
+          "id": 12873698,
+          "accuratePropertyClass": 3,
+          "mainPhotoId": 612503154,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: Beds: 1 double or 2 twins",
+          "blockIds": [
+            "1287369802_401694149_0_1_0"
+          ],
+          "ufi": -755070,
+          "checkinDate": "2027-01-15",
+          "reviewCount": 722,
+          "position": 14,
+          "longitude": 28.9649374,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/612503154.jpg?k=e88f29b682dfda2b4203b14238da168e8ab5e67e69de94186c6dab43581b01d7&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/612503154.jpg?k=e88f29b682dfda2b4203b14238da168e8ab5e67e69de94186c6dab43581b01d7&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/612503154.jpg?k=e88f29b682dfda2b4203b14238da168e8ab5e67e69de94186c6dab43581b01d7&o="
+          ],
+          "reviewScore": 9.2,
+          "rankingPosition": 14,
+          "qualityClass": 0,
+          "name": "Old Harbour Hotel istanbul",
+          "checkoutDate": "2027-01-18",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "currency": "EUR",
+          "countryCode": "tr",
+          "optOutFromGalleryChanges": 1,
+          "priceBreakdown": {
+            "grossPrice": {
+              "amountRounded": "$197",
+              "value": 196.84926900886,
+              "currency": "USD"
+            },
+            "taxExceptions": [],
+            "benefitBadges": [],
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 21.6534639734746
+            },
+            "strikethroughPrice": {
+              "amountRounded": "$328",
+              "value": 328.085269868366,
+              "currency": "USD"
+            }
+          },
+          "propertyClass": 3
+        }
+      },
+      {
+        "hotel_id": 14207280,
+        "accessibilityLabel": "Sistina Old City Hotel.\n4 out of 5 stars.\nThis is a Preferred property.\n9.3 Wonderful 1168 reviews.\n‎Fatih‬ • ‎1.4 km from downtown‬.\nEarly 2027 Deal.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 369 USD. Current price 166 USD..\n+20 USD taxes and charges.",
+        "property": {
+          "ufi": -755070,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "mainPhotoId": 696596738,
+          "blockIds": [
+            "1420728001_413849719_0_0_0_1093032"
+          ],
+          "longitude": 28.9644515779098,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/696596738.jpg?k=5e5756f7c01f6011f978ca820c132d60dbcf129a9b6cda4caa9b5c5f30d4cc2d&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/696596738.jpg?k=5e5756f7c01f6011f978ca820c132d60dbcf129a9b6cda4caa9b5c5f30d4cc2d&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/696596738.jpg?k=5e5756f7c01f6011f978ca820c132d60dbcf129a9b6cda4caa9b5c5f30d4cc2d&o="
+          ],
+          "reviewScore": 9.3,
+          "checkinDate": "2027-01-15",
+          "reviewCount": 1168,
+          "position": 15,
+          "reviewScoreWord": "Wonderful",
+          "latitude": 41.0185570814068,
+          "checkin": {
+            "untilTime": "23:30",
+            "fromTime": "14:00"
+          },
+          "wishlistName": "Istanbul",
+          "isFirstPage": true,
+          "id": 14207280,
+          "accuratePropertyClass": 4,
+          "checkoutDate": "2027-01-18",
+          "isPreferred": true,
+          "checkout": {
+            "untilTime": "12:30",
+            "fromTime": "12:00"
+          },
+          "currency": "EUR",
+          "name": "Sistina Old City Hotel",
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "value": 19.8695039756599,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "amountRounded": "$369",
+              "value": 368.635134683557,
+              "currency": "USD"
+            },
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 166.17987904643,
+              "amountRounded": "$166"
+            },
+            "benefitBadges": [
+              {
+                "explanation": "Early 2027 Deal",
+                "variant": "constructive",
+                "text": "Early 2027 Deal",
+                "identifier": "Early Year Deals"
+              }
+            ]
+          },
+          "propertyClass": 4,
+          "countryCode": "tr",
+          "rankingPosition": 15,
+          "qualityClass": 0
+        }
+      },
+      {
+        "hotel_id": 16760349,
+        "accessibilityLabel": "Roomy Nişantaşı Hotel.\n3 out of 5 stars.\n8.7 Excellent 75 reviews.\n‎Sisli‬ • ‎5.2 km from downtown‬.\nMobile-only price.\n Hotel room : Beds: 1 double or 2 twins.\nPrice for 3 nights, 2 adults.\nOriginal price 211 USD. Current price 159 USD..\n+18 USD taxes and charges.",
+        "property": {
+          "position": 16,
+          "reviewCount": 75,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 8.7,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/894220905.jpg?k=6c0b036bf6fbce613cd485596bc9d1d8640aaf28994aa078dd04d14db1fc76d1&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/894220905.jpg?k=6c0b036bf6fbce613cd485596bc9d1d8640aaf28994aa078dd04d14db1fc76d1&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/894220905.jpg?k=6c0b036bf6fbce613cd485596bc9d1d8640aaf28994aa078dd04d14db1fc76d1&o="
+          ],
+          "longitude": 28.9907164441803,
+          "blockIds": [
+            "1676034902_439334673_2_2_0"
+          ],
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: Beds: 1 double or 2 twins",
+          "mainPhotoId": 894220905,
+          "ufi": -755070,
+          "id": 16760349,
+          "accuratePropertyClass": 3,
+          "isFirstPage": true,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "reviewScoreWord": "Excellent",
+          "latitude": 41.0531208523692,
+          "countryCode": "tr",
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "value": 210.648437741956,
+              "amountRounded": "$211",
+              "currency": "USD"
+            },
+            "excludedPrice": {
+              "value": 17.5179892285406,
+              "currency": "USD"
+            },
+            "benefitBadges": [
+              {
+                "identifier": "Mobile Rate",
+                "text": "Mobile-only price",
+                "variant": "constructive",
+                "explanation": "Mobile-only price"
+              }
+            ],
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 159.254260554914,
+              "amountRounded": "$159"
+            }
+          },
+          "optOutFromGalleryChanges": 1,
+          "propertyClass": 3,
+          "name": "Roomy Nişantaşı Hotel",
+          "currency": "EUR",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "11:30"
+          },
+          "checkoutDate": "2027-01-18",
+          "qualityClass": 0,
+          "rankingPosition": 16
+        }
+      },
+      {
+        "hotel_id": 249557,
+        "accessibilityLabel": "Akgun Hotel Beyazit.\n4 out of 5 stars.\n7.5 Good 210 reviews.\n‎Fatih‬ • ‎1.1 km from downtown‬.\nMobile-only price.\nBreakfast included.\n Hotel room : Beds: 1 double or 2 twins.\nPrice for 3 nights, 2 adults.\nOriginal price 283 USD. Current price 156 USD..\n+17 USD taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "currency": "EUR",
+          "name": "Akgun Hotel Beyazit",
+          "optOutFromGalleryChanges": 1,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "USD",
+              "amountRounded": "$156",
+              "value": 155.548430059453
+            },
+            "benefitBadges": [
+              {
+                "identifier": "Mobile Rate",
+                "variant": "constructive",
+                "text": "Mobile-only price",
+                "explanation": "Mobile-only price"
+              }
+            ],
+            "excludedPrice": {
+              "value": 17.1103197290399,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "currency": "USD",
+              "value": 282.815314968867,
+              "amountRounded": "$283"
+            }
+          },
+          "propertyClass": 4,
+          "countryCode": "tr",
+          "rankingPosition": 17,
+          "qualityClass": 0,
+          "ufi": -755070,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: Beds: 1 double or 2 twins",
+          "mainPhotoId": 2643163,
+          "blockIds": [
+            "24955708_425853529_2_1_0"
+          ],
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/2643163.jpg?k=3841ebe360098b7161cfb085da53fd33d2ac00cb9e3964b4c877285e37ba2bb9&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/2643163.jpg?k=3841ebe360098b7161cfb085da53fd33d2ac00cb9e3964b4c877285e37ba2bb9&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/2643163.jpg?k=3841ebe360098b7161cfb085da53fd33d2ac00cb9e3964b4c877285e37ba2bb9&o="
+          ],
+          "longitude": 28.9608272910118,
+          "reviewScore": 7.5,
+          "checkinDate": "2027-01-15",
+          "position": 17,
+          "reviewCount": 210,
+          "latitude": 41.0088701346145,
+          "reviewScoreWord": "Good",
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "fromTime": "13:00",
+            "untilTime": "00:00"
+          },
+          "isFirstPage": true,
+          "id": 249557,
+          "accuratePropertyClass": 4
+        }
+      },
+      {
+        "hotel_id": 4760731,
+        "accessibilityLabel": "DORUK PALAS HOTEL.\n9.6 Exceptional 2323 reviews.\n‎Beyoglu‬ • ‎2.1 km from downtown‬.\nLimited-time Deal.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 658 USD. Current price 243 USD..\n+27 USD taxes and charges.\nWe have 1 left at this price.",
+        "property": {
+          "checkoutDate": "2027-01-18",
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "12:00"
+          },
+          "currency": "EUR",
+          "name": "DORUK PALAS HOTEL",
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 243.386809951851,
+              "amountRounded": "$243",
+              "currency": "USD"
+            },
+            "benefitBadges": [
+              {
+                "text": "Limited-time Deal",
+                "variant": "constructive",
+                "explanation": "Limited-time Deal",
+                "identifier": "Limited Time Deal"
+              }
+            ],
+            "excludedPrice": {
+              "value": 26.7727147172035,
+              "currency": "USD"
+            },
+            "strikethroughPrice": {
+              "currency": "USD",
+              "amountRounded": "$658",
+              "value": 657.789351194208
+            }
+          },
+          "propertyClass": 0,
+          "countryCode": "tr",
+          "rankingPosition": 18,
+          "qualityClass": 0,
+          "ufi": -755070,
+          "mainPhotoId": 223143996,
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "blockIds": [
+            "476073102_149168239_2_2_0_1143573"
+          ],
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/223143996.jpg?k=e5117ede03ce547ac0e880a08ee643047d60f4458e13b1251c1f73c5952fc541&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/223143996.jpg?k=e5117ede03ce547ac0e880a08ee643047d60f4458e13b1251c1f73c5952fc541&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/223143996.jpg?k=e5117ede03ce547ac0e880a08ee643047d60f4458e13b1251c1f73c5952fc541&o="
+          ],
+          "longitude": 28.9705026122685,
+          "reviewScore": 9.6,
+          "checkinDate": "2027-01-15",
+          "reviewCount": 2323,
+          "position": 18,
+          "reviewScoreWord": "Exceptional",
+          "latitude": 41.0267200704042,
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "wishlistName": "Istanbul",
+          "isFirstPage": true,
+          "id": 4760731,
+          "accuratePropertyClass": 0
+        }
+      },
+      {
+        "hotel_id": 7557134,
+        "accessibilityLabel": "Meroddi Barnathan Hotel.\nThis is a Preferred property.\n9.1 Wonderful 1830 reviews.\n‎Beyoglu‬ • ‎2.1 km from downtown‬.\nBreakfast included.\n Hotel room : 1 bed.\nPrice for 3 nights, 2 adults.\nOriginal price 305 USD. Current price 281 USD..\n+34 USD taxes and charges.\nWe have 2 left at this price.",
+        "property": {
+          "position": 19,
+          "reviewCount": 1830,
+          "checkinDate": "2027-01-15",
+          "reviewScore": 9.1,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/858342051.jpg?k=f8ec7f6df211bd20d825e463e259234108cdeb19ae743cd60baca5d2973d41e6&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/858342051.jpg?k=f8ec7f6df211bd20d825e463e259234108cdeb19ae743cd60baca5d2973d41e6&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/858342051.jpg?k=f8ec7f6df211bd20d825e463e259234108cdeb19ae743cd60baca5d2973d41e6&o="
+          ],
+          "longitude": 28.974289,
+          "blockIds": [
+            "755713401_332382767_2_1_0_134901"
+          ],
+          "recommendedUnitsConfigurationLabel": "<b>Hotel room</b>: 1 bed",
+          "mainPhotoId": 858342051,
+          "ufi": -755070,
+          "id": 7557134,
+          "accuratePropertyClass": 0,
+          "isFirstPage": true,
+          "wishlistName": "Istanbul",
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "latitude": 41.026822,
+          "reviewScoreWord": "Wonderful",
+          "countryCode": "tr",
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "currency": "USD",
+              "value": 305.440540166376,
+              "amountRounded": "$305"
+            },
+            "excludedPrice": {
+              "currency": "USD",
+              "value": 33.598418458842
+            },
+            "benefitBadges": [],
+            "grossPrice": {
+              "currency": "USD",
+              "value": 281.008556155765,
+              "amountRounded": "$281"
+            },
+            "taxExceptions": []
+          },
+          "optOutFromGalleryChanges": 0,
+          "propertyClass": 0,
+          "name": "Meroddi Barnathan Hotel",
+          "currency": "EUR",
+          "isPreferred": true,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "checkoutDate": "2027-01-18",
+          "qualityClass": 0,
+          "rankingPosition": 19
+        }
+      }
+    ],
+    "meta": [
+      {
+        "title": "3505 properties"
+      }
+    ],
+    "appear": [
+      {
+        "component": {
+          "props": {
+            "content": {
+              "props": {
+                "items": [
+                  {
+                    "props": {
+                      "component": {
+                        "props": {
+                          "items": [
+                            {
+                              "props": {
+                                "text": [
+                                  {
+                                    "font": "body_2",
+                                    "text": "Read more on how payments affect the order of listed properties"
+                                  },
+                                  {
+                                    "color": "foreground",
+                                    "text": "  ",
+                                    "font": "strong_2"
+                                  },
+                                  {
+                                    "color": "action_foreground",
+                                    "linkActions": [
+                                      {
+                                        "props": {
+                                          "url": "booking://webview?url=https%3A%2F%2Fm.booking.com%2Fgeneral.en-us.html%3Faid%3D332731%3Btmpl%3Ddocs%2Fterms-and-conditions"
+                                        }
+                                      }
+                                    ],
+                                    "text": "Learn more",
+                                    "font": "body_2"
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "spacing": "spacing_half"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "props": {}
+                  },
+                  {
+                    "props": {
+                      "component": {
+                        "props": {
+                          "accessibilityLabel": "Dismiss ranking information banner",
+                          "variant": "tertiary_tinted",
+                          "tertiaryTintedColor": "foreground",
+                          "icon": "close"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "fitContentWidth": true
+              }
+            },
+            "fill": true
+          }
+        },
+        "id": "cma"
+      },
+      {
+        "contentUrl": "https://mobile-apps.booking.com/json/mobile.saba?route_path=saba-chat-entrypoint&arrival_date=2027-01-15&categories_filter_additional_data=&departure_date=2027-01-18&dest_ids=-755070&exposure_api_version=2.59&flex_window=0&generate_map_bounding_box=1&guest_qty=2&include_bh_quality_classification=1&include_genius_badge=1&include_rtb=1&include_ski_information=1&location_source=autocomplete&mobile_saba_variant=1&outcome=search_results&reason=new_search&room_qty=1&sb_calendar_open=1&search_type=city&selected_filter_sources=&sort_by=auto&sort_by_source=sort_options&source=startup_page&travel_purpose=&units=metric&offset=0&affiliate_id=332731&attribution_affiliate_id=332731&currency_code=USD&device_id=a742aab9a760fa7dbeab1e3003ab75cb&distance_unit=metric&languagecode=en-us&min_saba_version=31&network_type=wifi&notification_auth_status=3&saba_version=179&screen_density=3&temperature_unit=c&user_os=26.6&user_version=69.4-iphone&categories_filter=price%3A%3AUSD-min-max&page=search-results"
+      },
+      {
+        "component": {
+          "props": {
+            "component": {
+              "props": {
+                "text": "Get instant access to our Genius loyalty program and enjoy discounts at properties worldwide.",
+                "title": "Sign in and save money"
+              }
+            },
+            "id": "signin_now"
+          }
+        },
+        "label": "Sign in and save money\nGet instant access to our Genius loyalty program and enjoy discounts at properties worldwide."
+      },
+      {
+        "component": {
+          "props": {
+            "component": {
+              "props": {
+                "payload": {
+                  "header_override": {
+                    "X-Booking-Affiliate-Id": 332731,
+                    "X-Booking-CCXP-Version": "2.59",
+                    "X-Booking-Deeplink-Affiliate-Id": 0
+                  },
+                  "screen_width": 1,
+                  "display_mode": "STANDARD",
+                  "currency_code": "USD",
+                  "language_code": "en-us",
+                  "placements": [
+                    {
+                      "accommodation_context": {
+                        "check_out": "2027-01-18",
+                        "children": [],
+                        "check_in": "2027-01-15",
+                        "adults": 2
+                      },
+                      "page": "ACCOMMODATION_SEARCH_RESULTS",
+                      "destination_location": {
+                        "ufi": -755070,
+                        "cc1": "tr"
+                      },
+                      "client_id": "08fa8c42-361d-439b-abbd-aba52cd896b7",
+                      "placement_name": "IN_FEED_ATTRACTION_BANNER"
+                    }
+                  ]
+                },
+                "contentUrl": "https://mobile-apps.booking.com/json/mobile.saba?route_path=cross-sell&arrival_date=2027-01-15&categories_filter_additional_data=&departure_date=2027-01-18&dest_ids=-755070&exposure_api_version=2.59&flex_window=0&generate_map_bounding_box=1&guest_qty=2&include_bh_quality_classification=1&include_genius_badge=1&include_rtb=1&include_ski_information=1&location_source=autocomplete&mobile_saba_variant=1&outcome=search_results&reason=new_search&room_qty=1&sb_calendar_open=1&search_type=city&selected_filter_sources=&sort_by=auto&sort_by_source=sort_options&source=startup_page&travel_purpose=&units=metric&offset=0&affiliate_id=332731&attribution_affiliate_id=332731&currency_code=USD&device_id=a742aab9a760fa7dbeab1e3003ab75cb&distance_unit=metric&languagecode=en-us&min_saba_version=31&network_type=wifi&notification_auth_status=3&saba_version=179&screen_density=3&temperature_unit=c&user_os=26.6&user_version=69.4-iphone&categories_filter=price%3A%3AUSD-min-max&component_id=attractions_cross_sell",
+                "method": "post"
+              }
+            },
+            "id": "attractions_cross_sell"
+          }
+        }
+      }
+    ]
+  }
+}
