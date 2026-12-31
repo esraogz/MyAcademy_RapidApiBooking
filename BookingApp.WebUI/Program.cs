@@ -1,4 +1,5 @@
 using BookingApp.DtoLayer.OptionSettings;
+using BookingApp.BusinessLayer.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -6,10 +7,14 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 builder.Services.AddOptions<RapidApiSettings>()
-                .Bind(builder.Configuration.GetSection(nameof(RapidApiSettings))) //Appsettings.json ve user secret daki RapidApi settings bilgilerini okuyup options sýnýfýmýzdaki property deðerleri ile eþeleþtirir.
+                .Bind(builder.Configuration.GetSection(nameof(RapidApiSettings))) //Appsettings.json ve user secret daki RapidApi settings bilgilerini okuyup options sýnýfýmýzdaki property deðerleri ile eþleþtirir.
                 .Validate((x => x.UseMockData ==true || !string.IsNullOrEmpty(x.ApiKey)), "Canlý API modunda çalýþmak için User Secrets içine RapidAPI anahtarýnýzý girmelisiniz!")
                 .ValidateOnStart(); //Ýlk etapta hatayý kontrol eder.
-                
+
+
+var rapidApiSettings = builder.Configuration.GetSection(nameof(RapidApiSettings)).Get<RapidApiSettings>() ?? new RapidApiSettings();
+builder.Services.AddBusinessServices(rapidApiSettings);
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
